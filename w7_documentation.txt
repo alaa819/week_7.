@@ -1,0 +1,20 @@
+WEEK 7 DOCUMENTATION
+Bug Found:
+The program did not validate invalid input such as negative price or quantity.
+
+Solution:
+Added input validation in the calculate_total() function.
+If the price or quantity is negative, the program raises a ValueError.
+
+Testing Result:
+All test cases passed successfully using pytest.
+
+Test Cases:
+1. calculate_total(10, 2) = 20 (Pass)
+2. calculate_total(10, 3) = 30 (Pass)
+3. calculate_total(20, 5) = 100 (Pass)
+4. calculate_total(-10, 2) raises ValueError (Pass)
+5. calculate_total(10, -2) raises ValueError (Pass)
+
+Conclusion:
+The program calculates the total payment correctly and handles invalid input. All pytest tests passed successfully.
